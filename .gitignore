@@ -1,0 +1,9 @@
+/windows/target/
+/backend/node_modules/
+/backend/dist/
+/android/.gradle/
+/android/.kotlin/
+/android/local.properties
+/android/**/build/
+.idea/
+*.iml
