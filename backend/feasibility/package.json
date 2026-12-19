@@ -1,0 +1,12 @@
+{
+    "name":  "todo-feasibility",
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "test":  "node --experimental-strip-types --test atomic.test.ts"
+                },
+    "dependencies":  {
+                         "@aws-sdk/client-dynamodb":  "^3.1194.0",
+                         "miniflare":  "^4.20260730.0"
+                     }
+}
