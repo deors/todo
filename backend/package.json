@@ -5,9 +5,14 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "test": "node --test test/health.test.mjs"
+    "test": "node --test test/health.test.mjs && npm run test:contract",
+    "test:contract": "tsc -p tsconfig.test.json && node --test dist/test/contract.test.js"
   },
   "devDependencies": {
+    "@apidevtools/swagger-parser": "^13.1.0",
+    "@types/node": "^22.20.8",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
     "typescript": "5.8.3"
   }
 }
