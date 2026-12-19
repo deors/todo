@@ -1,0 +1,347 @@
+{
+  "createGroupRequest": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "kind": "group",
+    "title": "Work"
+  },
+  "createGroup": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "kind": "group",
+    "title": "Work",
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z"
+  },
+  "invalid_request": {
+    "code": "invalid_request",
+    "message": "Invalid request"
+  },
+  "unauthorized": {
+    "code": "unauthorized",
+    "message": "Authentication required"
+  },
+  "conflict": {
+    "code": "conflict",
+    "message": "ID, revision or relationship conflict"
+  },
+  "listGroups": {
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "kind": "group",
+        "title": "Work",
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z"
+      }
+    ],
+    "nextCursor": "page2"
+  },
+  "cursor_expired": {
+    "code": "cursor_expired",
+    "message": "Restart pagination or synchronization"
+  },
+  "readGroup": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "kind": "group",
+    "title": "Work",
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z"
+  },
+  "not_found": {
+    "code": "not_found",
+    "message": "Entity unavailable"
+  },
+  "replaceGroupRequest": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "kind": "group",
+    "title": "Work (updated)"
+  },
+  "replaceGroup": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "kind": "group",
+    "title": "Work (updated)",
+    "revision": 2,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:05:00Z"
+  },
+  "deleteGroup": {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "kind": "group",
+    "revision": 3,
+    "deletedAt": "2026-12-18T12:10:00Z"
+  },
+  "createListRequest": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "kind": "list",
+    "title": "Release planning",
+    "groupId": "00000000-0000-4000-8000-000000000001"
+  },
+  "createList": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "kind": "list",
+    "title": "Release planning",
+    "groupId": "00000000-0000-4000-8000-000000000001",
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z"
+  },
+  "listLists": {
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "kind": "list",
+        "title": "Release planning",
+        "groupId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z"
+      }
+    ],
+    "nextCursor": "page2"
+  },
+  "readList": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "kind": "list",
+    "title": "Release planning",
+    "groupId": "00000000-0000-4000-8000-000000000001",
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z"
+  },
+  "replaceListRequest": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "kind": "list",
+    "title": "Release planning (updated)",
+    "groupId": "00000000-0000-4000-8000-000000000001"
+  },
+  "replaceList": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "kind": "list",
+    "title": "Release planning (updated)",
+    "groupId": "00000000-0000-4000-8000-000000000001",
+    "revision": 2,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:05:00Z"
+  },
+  "deleteList": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "kind": "list",
+    "revision": 3,
+    "deletedAt": "2026-12-18T12:10:00Z"
+  },
+  "createTaskRequest": {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "kind": "task",
+    "title": "Review API contract",
+    "listId": "00000000-0000-4000-8000-000000000002",
+    "completed": false,
+    "important": true,
+    "dueDate": "2026-12-20",
+    "reminderAt": "2026-12-19T13:00:00Z",
+    "note": "Review with the team"
+  },
+  "createTask": {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "kind": "task",
+    "title": "Review API contract",
+    "listId": "00000000-0000-4000-8000-000000000002",
+    "completed": false,
+    "important": true,
+    "dueDate": "2026-12-20",
+    "reminderAt": "2026-12-19T13:00:00Z",
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z",
+    "note": "Review with the team"
+  },
+  "listTasks": {
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "kind": "task",
+        "title": "Review API contract",
+        "listId": "00000000-0000-4000-8000-000000000002",
+        "completed": false,
+        "important": true,
+        "dueDate": "2026-12-20",
+        "reminderAt": "2026-12-19T13:00:00Z",
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z",
+        "note": "Review with the team"
+      }
+    ],
+    "nextCursor": "page2"
+  },
+  "readTask": {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "kind": "task",
+    "title": "Review API contract",
+    "listId": "00000000-0000-4000-8000-000000000002",
+    "completed": false,
+    "important": true,
+    "dueDate": "2026-12-20",
+    "reminderAt": "2026-12-19T13:00:00Z",
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z",
+    "note": "Review with the team"
+  },
+  "replaceTaskRequest": {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "kind": "task",
+    "title": "Review API contract (updated)",
+    "listId": "00000000-0000-4000-8000-000000000002",
+    "completed": false,
+    "important": true,
+    "reminderAt": "2026-12-19T13:00:00Z"
+  },
+  "replaceTask": {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "kind": "task",
+    "title": "Review API contract (updated)",
+    "listId": "00000000-0000-4000-8000-000000000002",
+    "completed": false,
+    "important": true,
+    "reminderAt": "2026-12-19T13:00:00Z",
+    "revision": 2,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:05:00Z"
+  },
+  "deleteTask": {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "kind": "task",
+    "revision": 3,
+    "deletedAt": "2026-12-18T12:10:00Z"
+  },
+  "createStepRequest": {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "kind": "step",
+    "title": "Check optional fields",
+    "taskId": "00000000-0000-4000-8000-000000000003",
+    "completed": false,
+    "note": "Check omitted and null values",
+    "dueDate": "2026-12-19"
+  },
+  "createStep": {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "kind": "step",
+    "title": "Check optional fields",
+    "taskId": "00000000-0000-4000-8000-000000000003",
+    "completed": false,
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z",
+    "note": "Check omitted and null values",
+    "dueDate": "2026-12-19"
+  },
+  "listSteps": {
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "kind": "step",
+        "title": "Check optional fields",
+        "taskId": "00000000-0000-4000-8000-000000000003",
+        "completed": false,
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z",
+        "note": "Check omitted and null values",
+        "dueDate": "2026-12-19"
+      }
+    ],
+    "nextCursor": "page2"
+  },
+  "readStep": {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "kind": "step",
+    "title": "Check optional fields",
+    "taskId": "00000000-0000-4000-8000-000000000003",
+    "completed": false,
+    "revision": 1,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:00:00Z",
+    "note": "Check omitted and null values",
+    "dueDate": "2026-12-19"
+  },
+  "replaceStepRequest": {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "kind": "step",
+    "title": "Check optional fields (updated)",
+    "taskId": "00000000-0000-4000-8000-000000000003",
+    "completed": false
+  },
+  "replaceStep": {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "kind": "step",
+    "title": "Check optional fields (updated)",
+    "taskId": "00000000-0000-4000-8000-000000000003",
+    "completed": false,
+    "revision": 2,
+    "createdAt": "2026-12-18T12:00:00Z",
+    "updatedAt": "2026-12-18T12:05:00Z"
+  },
+  "deleteStep": {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "kind": "step",
+    "revision": 3,
+    "deletedAt": "2026-12-18T12:10:00Z"
+  },
+  "pullChanges": {
+    "changes": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "kind": "group",
+        "title": "Work",
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "kind": "list",
+        "title": "Release planning",
+        "groupId": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "kind": "task",
+        "title": "Review API contract",
+        "listId": "00000000-0000-4000-8000-000000000002",
+        "completed": false,
+        "important": true,
+        "dueDate": "2026-12-20",
+        "reminderAt": "2026-12-19T13:00:00Z",
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z",
+        "note": "Review with the team"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "kind": "step",
+        "title": "Check optional fields",
+        "taskId": "00000000-0000-4000-8000-000000000003",
+        "completed": false,
+        "revision": 1,
+        "createdAt": "2026-12-18T12:00:00Z",
+        "updatedAt": "2026-12-18T12:00:00Z",
+        "note": "Check omitted and null values",
+        "dueDate": "2026-12-19"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "kind": "step",
+        "revision": 3,
+        "deletedAt": "2026-12-18T12:10:00Z"
+      }
+    ],
+    "cursor": "checkpoint5",
+    "hasMore": false
+  }
+}
